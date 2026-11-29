@@ -14,6 +14,8 @@ projects as I return to them, clean them up, and extend them.
   with instructions for running it.
 - Analytical calculations: full derivations, typeset in LaTeX next to the
   code that checks them numerically.
+- Machine-checked proofs: Lean 4 formalizations of the exact results, with
+  axiom audits, so each theorem can be checked independently.
 - Manuscripts and preprints: the write-ups that come out of this work.
 
 Each project has its own repository, and its README explains what the
@@ -30,7 +32,10 @@ with Bianchi I, from my undergraduate work.
 
 | Repository | Description |
 |---|---|
-| [hubbard-spectral-moments](https://github.com/zhineos/hubbard-spectral-moments) | Repulsively bound electron pairs and spectral moments of the strongly repulsive Hubbard model on the square lattice. Builds on D. Souza and F. Claro, [arXiv:1005.1857](https://arxiv.org/abs/1005.1857) (2010). |
+| [hubbard-spectral-moments](https://github.com/zhineos/hubbard-spectral-moments) | Spectral moments of the strongly repulsive Hubbard model on finite graphs: connectivity, exchange and virtual doublons. Paper ([arXiv:2611.19929](https://arxiv.org/abs/2611.19929)), code, checks and a Lean 4 formalization of 51 theorems; software DOI [10.5281/zenodo.24244236](https://doi.org/10.5281/zenodo.24244236). Builds on D. Souza and F. Claro, [arXiv:1005.1857](https://arxiv.org/abs/1005.1857) (2010). |
+| [physics-reference-library](https://github.com/zhineos/physics-reference-library) | Curated bibliography for this work: BibTeX, a catalog with DOI and arXiv links, and an index of the Lean theorems linked to their source lines. |
+
+Further results on finite Hubbard graphs will be added as their papers are released.
 
 ### Particle physics
 
