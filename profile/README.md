@@ -33,6 +33,7 @@ with Bianchi I, from my undergraduate work.
 | Repository | Description |
 |---|---|
 | [hubbard-spectral-moments](https://github.com/zhineos/hubbard-spectral-moments) | Spectral moments of the strongly repulsive Hubbard model on finite graphs: connectivity, exchange and virtual doublons. Paper ([arXiv:2611.19929](https://arxiv.org/abs/2611.19929)), code, checks and a Lean 4 formalization of 51 theorems; software DOI [10.5281/zenodo.24244236](https://doi.org/10.5281/zenodo.24244236). Builds on D. Souza and F. Claro, [arXiv:1005.1857](https://arxiv.org/abs/1005.1857) (2010). |
+| [hubbard-graph-theorems](https://github.com/zhineos/hubbard-graph-theorems) | Two exact results that build on the spectral moments: weighted triangle identities, where the projected third moment and the virtual-doublon cross trace both depend on the hopping only through Tr h³, and excess-doublon spectral selection, where at half filling the excess-one group receives a fraction O(U⁻⁴) of the onsite-pair weight. Two manuscripts, Lean 4 proofs (83 audited declarations), exact checks and evidence archives; DOI [10.5281/zenodo.24723203](https://doi.org/10.5281/zenodo.24723203). |
 | [physics-reference-library](https://github.com/zhineos/physics-reference-library) | Curated bibliography for this work: BibTeX, a catalog with DOI and arXiv links, and an index of the Lean theorems linked to their source lines. |
 
 Further results on finite Hubbard graphs will be added as their papers are released.
